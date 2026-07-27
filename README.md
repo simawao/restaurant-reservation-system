@@ -7,10 +7,9 @@ Mühendislik ve Doğa Bilimleri Fakültesi — Bilgisayar/Yazılım Mühendisli�
 
 | İsim | Öğrenci No | Görev |
 |------|------------|-------|
-| Simanur Gürsoy | 230502027 | Raporlama, Dokümantasyon, Diyagram, Frontend |
-| Ebrar İkbal Karakuzu | 230502028 | Sunum, Görselleştirme,Test, Frontend |
 | Alperen Yağmur | 250502015 | Backend, Frontend, Sistem Mimarisi, Diyagram |
-| Utku Daşar | 240502061 | Proje Takibi |
+| Simanur Gürsoy | 230502027 | Raporlama, Dokümantasyon, Diyagram, Frontend |
+| Ebrar İkbal Karakuzu | 230502028 | Sunum, Görselleştirme, Frontend |
 
 **Ders Sorumlusu:** Dr. Öğr. Üyesi Elif Pınar Hacıbeyoğlu
 

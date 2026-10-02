@@ -5,14 +5,6 @@
 **Kocaeli Sağlık ve Teknoloji Üniversitesi**
 Mühendislik ve Doğa Bilimleri Fakültesi — Bilgisayar/Yazılım Mühendisliği
 
-| İsim | Öğrenci No | Görev |
-|------|------------|-------|
-| Alperen Yağmur | 250502015 | Backend, Frontend, Sistem Mimarisi, Diyagram |
-| Simanur Gürsoy | 230502027 | Raporlama, Dokümantasyon, Diyagram, Frontend |
-| Ebrar İkbal Karakuzu | 230502028 | Sunum, Görselleştirme, Frontend |
-
-**Ders Sorumlusu:** Dr. Öğr. Üyesi Elif Pınar Hacıbeyoğlu
-
 ---
 
 ## 📋 İçindekiler
